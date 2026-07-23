@@ -1,29 +1,101 @@
 # 🚗 Car Rental System
 
-Explore the world of car rentals with the **Car Rental System**, a Java-based console application that combines learning and simulation. 🌟
-
-## Features
-
-🚀 Rent a Car: Experience the ease of renting cars through an interactive console.
-🔁 Return a Car: Effortlessly return previously rented cars and update availability.
-👥 Customer Management: Add new customers and maintain customer records.
-🚗 Car Management: Manage cars, brands, models, and pricing details.
-📝 Rental History: Keep track of rentals, customers, and rental durations.
-
-## Getting Started
-
-1. **Clone the Repo**: `git clone https://github.com/prabhatthakuryt/Car-Rental-System.git`
-
-## Contributions Welcome! 🎉
-
-Contribute to the project's growth. Open issues, submit pull requests, and collaborate with the community.
-
-## Future Roadmap 🛤️
-
-🤝 Support multiple customers renting the same car simultaneously.
-⏰ Implement date-based pricing adjustments.
-🎨 Develop a graphical user interface (GUI) for enhanced user experience.
+A Java Console-Based Car Rental System developed using Object-Oriented Programming (OOP) concepts. This application allows users to rent and return cars while managing customer and rental information through an interactive console interface.
 
 ---
 
-Feel the thrill of renting and returning cars while mastering OOP concepts. Dive into the Car Rental System and drive your learning forward! 🚗💨
+## 📌 Features
+
+- 🚗 Rent a Car
+- 🔄 Return a Car
+- 👤 Customer Registration
+- 🚙 View Available Cars
+- 💰 Rental Price Calculation
+- 📋 Rental Management
+- 🖥️ Interactive Console Menu
+
+---
+
+## 🛠️ Technologies Used
+
+- Java
+- Object-Oriented Programming (OOP)
+- ArrayList
+- Scanner
+- Java Collections Framework
+
+---
+
+## 📂 Project Structure
+
+```
+car-rental
+│
+├── src
+│   ├── Main.java
+│   ├── Car.java
+│   ├── Customer.java
+│   ├── Rental.java
+│   └── CarRentalSystem.java
+│
+└── README.md
+```
+
+---
+
+## ▶️ How to Run
+
+1. Clone the repository
+
+```bash
+git clone https://github.com/karthickrajac/car-rental.git
+```
+
+2. Open the project in VS Code.
+
+3. Compile and run `Main.java`.
+
+---
+
+## 📚 OOP Concepts Used
+
+- Classes and Objects
+- Encapsulation
+- Constructors
+- Method Calling
+- Object Composition
+- Collections (ArrayList)
+
+---
+
+## 📷 Sample Menu
+
+```
+===== Car Rental System =====
+
+1. Rent a Car
+2. Return a Car
+3. Exit
+
+Enter your choice:
+```
+
+---
+
+## 🚀 Future Improvements
+
+- User Login & Registration
+- File Handling
+- MySQL Database Integration (JDBC)
+- Admin Dashboard
+- GUI using JavaFX
+- Web-Based Version using Spring Boot
+- Online Booking System
+
+---
+
+## 👨‍💻 Author
+
+**Karthick Raja**
+
+GitHub: https://github.com/karthickrajac
